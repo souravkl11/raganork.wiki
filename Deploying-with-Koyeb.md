@@ -16,7 +16,7 @@ Copy API key and go to app, service, then click three dots and tap on `edit serv
 ### Step 3
 Go to your bot number and type:
 <br>
-`>process.env.KOYEB_API_KEY="YOUR_API_KEY"` ( API key must be inside quotes " )
+`>process.env.KOYEB_API_KEY="YOUR_API_KEY"` ( API key must be inside quotes ", no response will come if its success.)
 <br>
 After this, type:
 <br>
