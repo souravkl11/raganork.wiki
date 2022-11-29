@@ -1,5 +1,6 @@
 # _➥ Welcome to the Raganork WiKi_
 ### _Most of the answers for FAQs are given here. Use a translator if you don't understand and don't repeat asking these ;/_
+## _➥ [Deploy to Koyeb](https://github.com/souravkl11/raganork-md/wiki/Deploying-with-Koyeb)_
 ## _➥ [External plugins](https://github.com/souravkl11/raganork-md/wiki/External-plugins)_
 ## _• How to set up:_
 ### _➥ [Deploy](https://github.com/souravkl11/raganork-md/wiki/Deploy)_
