@@ -1,4 +1,5 @@
 ## _➥ Plugins can be installed by using `.install <link>`. Use the links below_
+### _➥ [Live score (IPL)](https://gist.github.com/souravkl11/c92d6377e1d206173eed99f44d1bdeba)_
 ### _➥ [Autobio](https://gist.github.com/souravkl11/9d4bc508167c2aca2a637eb54be6000b)_
 ### _➥ [Auto forwarder](https://gist.github.com/souravkl11/d1d4e7ded4da6054b7dde3050ae2c4c8)_
 ### _➥ [Auto BGM](https://gist.github.com/souravkl11/7fb7abe0d55312c646bd0d3c56f48e63)_
