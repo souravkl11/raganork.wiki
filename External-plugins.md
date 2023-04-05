@@ -6,6 +6,7 @@
 ### _➥ [Auto Sticker](https://gist.github.com/souravkl11/0c6af5ed5ced1e2a07fb9f2f847d7707)_
 ### _➥ [Group Link automatic delete](https://gist.github.com/souravkl11/502776f8fd968b1cab61fa828acbe905)_
 ### _➥ [Mention audio](https://gist.github.com/souravkl11/4c5c4474abf19f4f8bba23f2c1a7fb18)_
+### _➥ [Custom mention](https://gist.github.com/souravkl11/1bf9870002ab1bde5f90dcee2eef517d)_
 ### _➥ [fd (forward)](https://gist.github.com/souravkl11/30c39e44fe70e7545e397c2c2ae2fae0)_
 ### _➥ [setudo/delsudo (new)](https://gist.github.com/souravkl11/9ed8d6604ea9f63170a51fb3573e8d72)_
 ### _➥ [Admin Pack - Admins can use admin commands without sudo](https://gist.github.com/souravkl11/06ed66a2cacdd53f09465d7babc65f4e)_
